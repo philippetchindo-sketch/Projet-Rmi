@@ -1,0 +1,10 @@
+com\store\rmi\ChatServer.class
+com\store\rmi\Message.class
+com\store\rmi\RmiChat.class
+com\store\rmi\ChatClient.class
+com\store\rmi\ChatClientImpl$1.class
+com\store\rmi\ServerMain.class
+com\store\rmi\ChatServerImpl.class
+com\store\rmi\Message$Type.class
+com\store\rmi\ClientMain.class
+com\store\rmi\ChatClientImpl.class

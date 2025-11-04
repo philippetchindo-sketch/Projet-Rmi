@@ -1,0 +1,45 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-source
+'17'
+-sourcepath
+'D:/Rmi-chat/Rmi-chat/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'D:/Rmi-chat/Rmi-chat/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'ProjetRmichat 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'ProjetRmichat 1.0-SNAPSHOT API'
+com.store.rmi
+D:\Rmi-chat\Rmi-chat\src\main\java = 1762213057723
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\allclasses-index.html = 1762214677773
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\allpackages-index.html = 1762214677777
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\element-list = 1762214677568
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\help-doc.html = 1762214677870
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\index-all.html = 1762214677854
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\index.html = 1762214677857
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\jquery-ui.overrides.css = 1762214677921
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\member-search-index.js = 1762214677795
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\module-search-index.js = 1762214677782
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\overview-tree.html = 1762214677731
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\package-search-index.js = 1762214677786
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\script.js = 1762214677875
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\search.js = 1762214677879
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\serialized-form.html = 1762214677631
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\stylesheet.css = 1762214677873
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\tag-search-index.js = 1762214677805
+D:\Rmi-chat\Rmi-chat\target\reports\apidocs\type-search-index.js = 1762214677791

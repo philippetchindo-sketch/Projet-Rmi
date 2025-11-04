@@ -6,5 +6,6 @@ com\store\rmi\ChatClientImpl$1.class
 com\store\rmi\ServerMain.class
 com\store\rmi\ChatServerImpl.class
 com\store\rmi\Message$Type.class
+.netbeans_automatic_build
 com\store\rmi\ClientMain.class
 com\store\rmi\ChatClientImpl.class
